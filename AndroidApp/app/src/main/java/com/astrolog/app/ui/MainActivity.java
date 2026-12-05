@@ -24,6 +24,7 @@ import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.google.android.material.progressindicator.LinearProgressIndicator;
 
 import java.io.File;
+import java.util.List;
 
 /**
  * Home screen: lists every observing session (feature b), with search,
@@ -66,8 +67,16 @@ public class MainActivity extends AppCompatActivity implements SessionAdapter.Li
     }
 
     private void loadSessions() {
-        adapter.setSessions(db.getAllSessions());
+        List<ObservingSession> sessions = db.getAllSessions();
+        adapter.setSessions(sessions);
         updateEmptyState();
+
+        // Statistics in the toolbar, e.g. "3 sessions · 8 objects seen"
+        int objects = 0;
+        for (ObservingSession s : sessions) objects += s.getObservationCount();
+        if (getSupportActionBar() != null) {
+            getSupportActionBar().setSubtitle(sessions.size() + " sessions · " + objects + " objects seen");
+        }
     }
 
     private void updateEmptyState() {
