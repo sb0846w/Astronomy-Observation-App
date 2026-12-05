@@ -165,6 +165,14 @@ public class CatalogueService
         },
         new()
         {
+            Name = "Beehive Cluster", Type = "Star cluster", Aliases = ["M44", "Praesepe"], Symbol = "⁂", Constellation = "Cancer",
+            Distance = "About 580 light years", Brightness = "About magnitude 3.7",
+            BestSeen = "Late winter and spring evenings",
+            Description = "A large open cluster of hundreds of stars in the faint constellation Cancer, visible to the naked eye as a misty patch from a dark site.",
+            ObservingTips = "Use binoculars or the lowest magnification: the cluster is wider than three full Moons."
+        },
+        new()
+        {
             Name = "International Space Station", Type = "Satellite / ISS", Aliases = ["ISS"], Symbol = "✈", Constellation = "Crosses the sky",
             Distance = "About 400 km above Earth", Brightness = "Often brighter than any star",
             BestSeen = "Passes shortly after dusk or before dawn",
