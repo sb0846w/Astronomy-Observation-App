@@ -111,6 +111,12 @@ public class SessionFormActivity extends AppCompatActivity {
             if (savedInstanceState == null) populateForm(editingSession);
         } else {
             setTitle(R.string.title_add_session);
+            if (savedInstanceState == null) {
+                // New session: start with today's date (the user can still change it)
+                String today = DateUtils.toStorage(Calendar.getInstance());
+                editDate.setTag(today);
+                editDate.setText(DateUtils.toDisplay(today));
+            }
         }
 
         if (savedInstanceState != null && savedInstanceState.containsKey(STATE_LAT)) {
