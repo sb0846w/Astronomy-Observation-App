@@ -5,4 +5,4 @@ Student 2: <Shivani Burra>        ID: <001573615>      Role: Feature b (SQLite, 
 Student 3: <Yagnesh Mandava>      ID: <001585840-5>    Role: Features c + d (observations, cloud upload, photos)
 Student 4: <Bhagyasri Yerravaru>  ID: <001574166-4>    Role: Feature e (.NET MAUI hybrid app)
 
-Git repository (Azure DevOps): <paste link here>
+Git repository (Azure DevOps): https://sb0846w@dev.azure.com/sb0846w/astrolog/_git/astrolog
